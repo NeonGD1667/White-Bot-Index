@@ -1,41 +1,71 @@
 {
-  "version": 1,
-  "macros": [
+  "version": 2,
+  "project": {
+    "name": "White Bot",
+    "repository": "https://github.com/NeonGD1667/White-Bot",
+    "index_repository": "https://github.com/NeonGD1667/White-Bot-Index",
+    "branch": "main"
+  },
+  "supported_formats": [
     {
-      "id": "entry",
-      "name": "entry",
-      "format": "gdr",
-      "file": "macros/gdr/entry.cpp"
+      "id": "gdr",
+      "name": "GDR",
+      "extension": ".gdr",
+      "direction": "export",
+      "description": "GDR1 MessagePack"
     },
     {
-      "id": "entry",
-      "name": "entry",
-      "format": "gdr2",
-      "file": "macros/gdr2/entry.cs"
+      "id": "json",
+      "name": "GDR JSON",
+      "extension": ".gdr.json",
+      "direction": "export",
+      "description": "GDR1 JSON"
     },
     {
-      "id": "mod",
-      "name": "mod",
-      "format": "json",
-      "file": "macros/json/mod.json"
+      "id": "gdr2",
+      "name": "GDR2",
+      "extension": ".gdr2",
+      "direction": "export"
     },
     {
-      "id": "fun",
-      "name": "fun",
-      "format": "slc2",
-      "file": "macros/slc2/fun.rs"
+      "id": "slc2",
+      "name": "SLC2",
+      "extension": ".slc2",
+      "direction": "export"
     },
     {
-      "id": "fun",
-      "name": "fun",
-      "format": "slc3",
-      "file": "macros/slc3/fun.luau"
+      "id": "slc3",
+      "name": "SLC3",
+      "extension": ".slc3",
+      "direction": "export"
     },
     {
-      "id": "funnymacro",
-      "name": "funnymacro",
-      "format": "slc3",
-      "file": "macros/slc3/funnymacro.slc3"
+      "id": "wbr",
+      "name": "WBR",
+      "extension": ".wbr",
+      "direction": "export",
+      "description": "Native White Bot replay"
+    },
+    {
+      "id": "hydro",
+      "name": "Hydro",
+      "extension": ".hydro",
+      "direction": "export"
+    },
+    {
+      "id": "oxy",
+      "name": "Oxy",
+      "extension": ".oxy",
+      "direction": "export"
+    },
+    {
+      "id": "xd",
+      "name": "XD",
+      "extension": ".xd",
+      "direction": "import",
+      "description": "Import-only compatibility format"
     }
-  ]
+  ],
+  "count": 0,
+  "macros": []
 }
