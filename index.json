@@ -59,6 +59,13 @@
       "direction": "export"
     },
     {
+      "id": "txt",
+      "name": "TXT",
+      "extension": ".txt",
+      "direction": "import",
+      "description": "Plaintext compatibility format; only applicable when macro data fits the supported text representation"
+    },
+    {
       "id": "xd",
       "name": "XD",
       "extension": ".xd",
