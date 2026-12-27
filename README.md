@@ -8,6 +8,7 @@ A community macro directory and project hub for [White Bot](https://github.com/N
 
 - Browse, search and filter community macros.
 - Open the original macro file on GitHub or download it.
+- Read user documentation for recording, saving, loading, playback, formats, Macro Index and Macro Swapper.
 - View the White Bot source repository and useful source locations.
 - Read the live project changelog.
 - Browse GitHub releases, prereleases and downloadable assets.
@@ -27,6 +28,7 @@ The index schema advertises the formats supported by White Bot V4:
 | `wbr` | White Bot Replay | `.wbr` | Export |
 | `hydro` | Hydro | `.hydro` | Export |
 | `oxy` | Oxy | `.oxy` | Export |
+| `txt` | Plaintext | `.txt` | Import-only / conditional compatibility |
 | `xd` | XD | `.xd` | Import only |
 
 Toasty TTR is intentionally not listed: it is not shipped by White Bot.
