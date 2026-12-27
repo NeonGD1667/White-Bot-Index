@@ -66,6 +66,13 @@
       "description": "Import-only compatibility format"
     }
   ],
-  "count": 0,
-  "macros": []
+  "count": 1,
+  "macros": [
+    {
+      "id": "funnymacro-slc3",
+      "name": "funnymacro",
+      "format": "slc3",
+      "file": "macros/slc3/funnymacro.slc3"
+    }
+  ]
 }
